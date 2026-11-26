@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aapo – Bootstrap-sivu</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="oma.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+  <nav class="navbar navbar-inverse navbar-static-top">
+    <div class="container">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="index.html">Aapo</a>
+      </div>
+      <ul class="nav navbar-nav">
+        <li class="active"><a href="index.html">Etusivu</a></li>
+        <li>
+          <a href="https://www.w3schools.com/bootstrap/" target="_blank" rel="noopener noreferrer">
+            W3Schools Bootstrap
+          </a>
+        </li>
+        <li>
+          <a href="https://www.w3schools.com/bootstrap/bootstrap_navbar.asp" target="_blank" rel="noopener noreferrer">
+            Bootstrap Navbar
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="jumbotron text-center">
+    <h1>Aapo – Bootstrap-sivu</h1>
+    <p>Tämä sivu on responsiivinen: muuta ikkunan kokoa nähdäksesi, miten asettelu mukautuu eri näytöille.</p>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-3 oma-lohko">
+        <h3>1. Sivun rakenne</h3>
+        <p>
+          Sivu on rakennettu Bootstrapin ruudukkojärjestelmällä (<code>container</code>, <code>row</code> ja
+          <code>col-sm-*</code>) sekä yläreunan navigaatiopalkilla. Linkit avautuvat uuteen sivulle/välilehteen:
+          <a href="https://www.w3schools.com/bootstrap/bootstrap_navbar.asp" target="_blank" rel="noopener noreferrer">
+            Bootstrap Navbar -ohje
+          </a>.
+        </p>
+      </div>
+
+      <div class="col-sm-3 oma-lohko">
+        <h3>2. CSS-ratkaisu</h3>
+        <p>
+          Tyylit on jaettu kahteen osaan: valmiisiin Bootstrap-luokkiin sekä omaan ulkoiseen tyylitiedostoon
+          <code>oma.css</code>, joka on liitetty sivulle <code>&lt;link rel="stylesheet" href="oma.css"&gt;</code>-tagilla.
+        </p>
+      </div>
+
+      <div class="col-sm-3 oma-lohko">
+        <h3>3. Bootstrapin minimivaatimukset</h3>
+        <p>
+          Bootstrap-sivulla on oltava HTML5-dokumenttityyppi (<code>&lt;!DOCTYPE html&gt;</code>),
+          responsiivinen <code>viewport</code>-meta-tagi, Bootstrapin CSS-tiedosto sekä komponentteja varten
+          jQuery ja Bootstrapin JavaScript.
+        </p>
+      </div>
+
+      <div class="col-sm-3 oma-lohko">
+        <h3>4. Kuittaus</h3>
+        <p>
+          Kuittaus: tehtävän kohdat on toteutettu ja testattu paikallisesti Visual Studio Codessa ja selaimessa.
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

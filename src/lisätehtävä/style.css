@@ -1,0 +1,233 @@
+:root {
+  --ruskea-tumma: #8b3309;
+  --ruskea-keski: #9e3d0e;
+  --ruskea-vaalea: #cfa188;
+  --tausta: #f3f3f3;
+  --kortti: #ffffff;
+  --teksti: #222222;
+  --linkki: #9e3d0e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 12px;
+  background-color: var(--tausta);
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  color: var(--teksti);
+  line-height: 1.45;
+}
+
+.sivu {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: var(--kortti);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Yläpalkki ja navigaatio */
+.ylapalkki {
+  background-color: var(--ruskea-tumma);
+  color: #ffffff;
+  padding: 14px 20px 0 20px;
+}
+
+.ylapalkki-yla {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logo a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.some-linkit {
+  display: flex;
+  gap: 8px;
+}
+
+.some-linkit a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: var(--ruskea-tumma);
+  text-decoration: none;
+}
+
+.some-linkit svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
+.navigaatio {
+  display: flex;
+  gap: 18px;
+  margin-top: 12px;
+  padding-bottom: 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.navigaatio a {
+  color: #f7dfd2;
+  text-decoration: none;
+}
+
+.navigaatio a:hover,
+.navigaatio a.aktiivinen {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Banneri */
+.banneri {
+  width: 100%;
+  background-color: #d8dee0;
+  overflow: hidden;
+}
+
+.banneri img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: cover;
+}
+
+/* Pääsisältö (2 palstaa) */
+.sisalto {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 32px;
+  padding: 26px 28px 34px 28px;
+}
+
+h2 {
+  margin: 0 0 14px 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ruskea-keski);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.otsikkopalkki {
+  background-color: var(--ruskea-keski);
+  color: #ffffff;
+  padding: 7px 12px;
+  margin: 0 0 14px 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.otsikkopalkki.vali {
+  margin-top: 24px;
+}
+
+h3 {
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ruskea-keski);
+  text-transform: uppercase;
+}
+
+p {
+  margin: 0 0 13px 0;
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--linkki);
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.jasenlista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.jasenlista li {
+  margin-bottom: 3px;
+}
+
+.diskografia-lista {
+  list-style: disc;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+}
+
+.diskografia-lista li {
+  margin-bottom: 4px;
+}
+
+.yhteystieto-lohko {
+  margin-bottom: 18px;
+  font-size: 0.88rem;
+}
+
+.yhteystieto-lohko strong {
+  color: var(--ruskea-tumma);
+}
+
+/* Alatunniste */
+.motto-palkki {
+  background-color: var(--ruskea-vaalea);
+  color: #1c1c1c;
+  text-align: center;
+  padding: 11px 16px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.alatunniste {
+  background-color: var(--ruskea-tumma);
+  color: #f3d8c9;
+  text-align: center;
+  padding: 9px 14px;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 680px) {
+  .sisalto {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .logo {
+    font-size: 1.55rem;
+  }
+}
